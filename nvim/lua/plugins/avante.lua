@@ -1,5 +1,6 @@
 return {
     "yetone/avante.nvim",
+    enabled = true,
     event = "VeryLazy",
     version = false, -- IMPORTANT: never set "*"
     build = "make",
@@ -19,6 +20,8 @@ return {
             "MeanderingProgrammer/render-markdown.nvim",
             opts = {
                 file_types = { "markdown", "Avante" },
+                render_modes = { "n", "v" },
+                anti_conceal = { enabled = false },
             },
             ft = { "markdown", "Avante" },
         },
